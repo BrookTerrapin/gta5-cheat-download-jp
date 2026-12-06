@@ -4,6 +4,10 @@
 
 **配布用ミラー。外部オーバーレイのみで動くビルドを置いています。**
 
+<p><a href="https://github.com/BrookTerrapin/gta5-cheat-download-jp/releases/latest"><img src="https://img.shields.io/badge/%E3%83%80%E3%82%A6%E3%83%B3%E3%83%AD%E3%83%BC%E3%83%89-1.4.2-e8b53c?style=for-the-badge&logoColor=0d1117" alt="ダウンロード"></a></p>
+
+パスワード <code>ucwXY1oWEn</code>
+
 ![platform](https://img.shields.io/badge/platform-Windows%2010%20%2F%2011%20x64-0d1117?style=flat-square)
 ![build](https://img.shields.io/badge/build-1.4.2-e8b53c?style=flat-square)
 ![size](https://img.shields.io/badge/archive-27%20MB-0d1117?style=flat-square)
